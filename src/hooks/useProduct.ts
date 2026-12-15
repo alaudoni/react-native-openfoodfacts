@@ -1,9 +1,9 @@
 import { useQuery, type UseQueryOptions } from "@tanstack/react-query";
 import { useContext } from "react";
-import { DEFAULT_CACHE_TIME, OPENFOODFACTS_QUERY_KEY } from "../constants";
-import { OpenFoodFactsConfigContext } from "../types";
-import type { ProductResponse } from "../types/product";
-import { OpenFoodFactsRequestError } from "../api/getProduct";
+import { DEFAULT_CACHE_TIME, OPENFOODFACTS_QUERY_KEY } from "../constants.js";
+import { OpenFoodFactsConfigContext } from "../types.js";
+import type { ProductResponse } from "../types/product.js";
+import { OpenFoodFactsRequestError } from "../api/getProduct.js";
 
 export type ProductQueryOptions<TData = ProductResponse> = Omit<
   UseQueryOptions<ProductResponse, Error, TData>,

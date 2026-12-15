@@ -1,6 +1,6 @@
 import React from "react";
 import type { FetchFn } from "@openfoodfacts/openfoodfacts-nodejs";
-import { ProductResponse } from "./types/product";
+import { ProductResponse } from "./types/product.js";
 
 export type OpenFoodFactsEnvironment = "production" | "staging";
 

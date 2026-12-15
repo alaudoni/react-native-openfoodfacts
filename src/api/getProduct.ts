@@ -1,7 +1,7 @@
 import { OpenFoodFacts } from "@openfoodfacts/openfoodfacts-nodejs";
 import type { FetchFn } from "@openfoodfacts/openfoodfacts-nodejs";
-import type { OpenFoodFactsApi, OpenFoodFactsConfig } from "../types";
-import { PRODUCTION_URL, STAGING_URL } from "../constants";
+import type { OpenFoodFactsApi, OpenFoodFactsConfig } from "../types.js";
+import { PRODUCTION_URL, STAGING_URL } from "../constants.js";
 
 export class OpenFoodFactsRequestError extends Error {
   constructor(

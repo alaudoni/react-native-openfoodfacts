@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.1 — 2026-12-15
+
+- Ship ESM and CommonJS entries with format-specific TypeScript declarations.
+- Fix a split React Query context on startup in Expo SDK 58 apps using ESM imports.
+- Keep the existing public API and peer dependencies.
+
 ## 0.2.0 — 2026-10-13
 
 Migrate barcode lookup to the official Open Food Facts JavaScript SDK and its

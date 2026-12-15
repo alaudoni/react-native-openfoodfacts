@@ -17,6 +17,18 @@ npm install react-native-openfoodfacts @tanstack/react-query
 React 18/19 and TanStack React Query 5 are peer dependencies. See the
 [compatibility report](docs/sdk-compatibility.md) for verification limits.
 
+## Module formats
+
+Starting with 0.2.1, the package provides separate ESM and CommonJS builds
+with matching TypeScript declarations. Metro can resolve ESM imports from
+your app and the library to the same React Query context. This fixes a
+startup error (`No QueryClient set`) reproduced with Expo SDK 58.
+
+Use ES imports consistently in React Native, including for the provider and
+hooks. CommonJS consumers can continue to use `require()`. Mixing formats in
+the same application can create separate contexts, default clients and error
+classes. Keep a single installed copy of each peer dependency.
+
 ## Setup
 
 ```tsx

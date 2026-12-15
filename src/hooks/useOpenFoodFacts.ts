@@ -1,5 +1,5 @@
 import { useContext } from "react";
-import { OpenFoodFactsConfigContext } from "../types";
+import { OpenFoodFactsConfigContext } from "../types.js";
 
 /** Access the imperative API. For reactive lookups, use useProduct instead. */
 export function useOpenFoodFacts() {

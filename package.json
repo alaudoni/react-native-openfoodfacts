@@ -1,6 +1,6 @@
 {
   "name": "react-native-openfoodfacts",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "React Native hooks and client for the official Open Food Facts JavaScript SDK",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -20,14 +20,23 @@
   },
   "exports": {
     ".": {
-      "types": "./dist/index.d.ts",
-      "import": "./dist/index.js",
-      "require": "./dist/index.js"
+      "import": {
+        "types": "./dist/esm/index.d.ts",
+        "default": "./dist/esm/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      }
     }
   },
   "scripts": {
-    "build": "tsc",
-    "prepublishOnly": "npm run build",
+    "clean": "node scripts/clean.cjs",
+    "build": "npm run clean && npm run build:cjs && npm run build:esm",
+    "build:cjs": "tsc -p tsconfig.json",
+    "build:esm": "tsc -p tsconfig.esm.json && node scripts/mark-esm.cjs",
+    "test": "npm run build && node scripts/check-exports.cjs",
+    "prepublishOnly": "npm test",
     "version": "npm run build",
     "typecheck": "tsc --noEmit",
     "prepack": "npm run build"

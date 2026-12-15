@@ -1,9 +1,9 @@
-export * from "./hooks/useOpenFoodFacts";
-export * from "./OpenFoodFactsProvider";
-export * from "./types";
-export * from "./types/product";
-export * from "./hooks/useProduct";
+export * from "./hooks/useOpenFoodFacts.js";
+export * from "./OpenFoodFactsProvider.js";
+export * from "./types.js";
+export * from "./types/product.js";
+export * from "./hooks/useProduct.js";
 export {
   createOpenFoodFactsClient,
   OpenFoodFactsRequestError,
-} from "./api/getProduct";
+} from "./api/getProduct.js";

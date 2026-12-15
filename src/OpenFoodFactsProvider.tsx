@@ -1,8 +1,8 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import React, { ReactNode, useMemo } from "react";
-import { createOpenFoodFactsClient } from "./api/getProduct";
-import { DEFAULT_CACHE_TIME } from "./constants";
-import { OpenFoodFactsConfig, OpenFoodFactsConfigContext } from "./types";
+import { createOpenFoodFactsClient } from "./api/getProduct.js";
+import { DEFAULT_CACHE_TIME } from "./constants.js";
+import { OpenFoodFactsConfig, OpenFoodFactsConfigContext } from "./types.js";
 
 type OFFProviderProps = {
   children: ReactNode;
